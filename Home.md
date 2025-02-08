@@ -15,11 +15,14 @@ Welcome to the explore-angular-19 wiki!
 - [nvm](https://github.com/nvm-sh/nvm) (macOS/Linux) or [nvm-windows](https://github.com/coreybutler/nvm-windows) (Windows)
 - Node.js 23, npm 10.9.2, 
 - In case you are facing below error, You need to run `Set-ExecutionPolicy Unrestricted` in a Powershell prompt with administrative rights. You also possibly need to restart you computer after that.
-![image](https://github.com/user-attachments/assets/163dd2fe-b1d3-4c69-95ae-a9f16da07bd7)
+![image](https://github.com/user-attachments/assets/8636901d-a3e9-4d30-8bc2-895cfcd959db)
+
     - `nvm install v23.7.0`
     - `nvm use v23.7.0`
     - `npm install -g @angular/cli`
-    - ![image](https://github.com/user-attachments/assets/036f4849-b002-45bc-81a2-4fd4408c65bb)
+    - 
+![image](https://github.com/user-attachments/assets/e83799de-1df5-4e7f-9a7c-15f2efeba30c)
+
 
 - Any editor (preferred Visual Studio Code)
 - If you switch between versions of Node.js/npm:
