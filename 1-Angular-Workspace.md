@@ -4,7 +4,7 @@
 - Having one **node_modules** folder across projects.
 - It consists of configuration files, build tools, and other resources necessary for project development. 
 
-    <img src="https://github.com/user-attachments/assets/fefe03a6-25d7-4b8a-b84b-403010175fe9" width="400" height="400"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/user-attachments/assets/a8955ded-53ab-44e7-a30b-98245d6bb7c1" width="400" height="400">
+    <img src="https://github.com/user-attachments/assets/fefe03a6-25d7-4b8a-b84b-403010175fe9" width="400" height="400"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/user-attachments/assets/a8955ded-53ab-44e7-a30b-98245d6bb7c1" width="400" height="400">
 - That means admin-app / ticketing-app should be build & deployed as separate applications. In local, ng serve admin-app / ng serve ticketing-app should be used.
 ## Benefits of Single Workspace and Multiple Projects:
 - Code Reusability
