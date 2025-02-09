@@ -9,7 +9,10 @@ Welcome to the explore-angular-19 wiki!
 
 <a name="prerequisites"></a>
 ## Prerequisites
-**Note** you should have **node v6.5.0 or higher** and **npm 3.10.3 or higher**.
+- NodeJS
+- Angular CLI
+- Typescript
+
 <a name="installation"></a>
 ## Installation
 - [nvm](https://github.com/nvm-sh/nvm) (macOS/Linux) or [nvm-windows](https://github.com/coreybutler/nvm-windows) (Windows)
@@ -20,7 +23,7 @@ Welcome to the explore-angular-19 wiki!
     - `nvm install v23.7.0`
     - `nvm use v23.7.0`
     - `npm install -g @angular/cli`
-    - 
+
 ![image](https://github.com/user-attachments/assets/e83799de-1df5-4e7f-9a7c-15f2efeba30c)
 
 
