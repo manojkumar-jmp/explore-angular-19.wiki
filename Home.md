@@ -57,3 +57,5 @@ Welcome to the explore-angular-19 wiki!
   - Form Modal
   - Internationalization
   - Testing (unit and end-to-end)
+![image](https://github.com/user-attachments/assets/8eb92c93-a0dd-4f87-bccc-d67d87963a77)
+
